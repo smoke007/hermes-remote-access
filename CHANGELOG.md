@@ -3,6 +3,14 @@
 All notable changes to this project are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions use SemVer.
 
+## [Unreleased]
+
+### Added
+
+- Contributor docs: `AGENTS.md` (mechanical rule list for coding agents),
+  `CONTRIBUTING.md` (entry point + local test setup), and
+  `.github/PULL_REQUEST_TEMPLATE.md` (gate checklist shown on PR creation).
+
 ## [1.1.0] — 2026-12-18
 
 ### Added
