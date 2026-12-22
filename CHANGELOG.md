@@ -3,7 +3,9 @@
 All notable changes to this project are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions use SemVer.
 
-## [Unreleased]
+## [1.1.1] — 2026-12-21
+
+Proxmox VE token ACL docs correction (contributed by @Goat225) and contributor documentation.
 
 ### Added
 
@@ -18,6 +20,14 @@ All notable changes to this project are documented here. Format follows
   the token (a token-only ACL yields zero effective permissions). Updated the
   `docs/proxmox.md` example, the API-reference and skill-reference header
   syntax (`Authorization: PVEAPIToken=...`), and the skill reference.
+
+### Docs
+
+- Skill `hermes-ssh-least-privilege` version 2.2.1.
+
+### Tests
+
+- PR #2 rebased head: Docker 130/0, no-Docker 38/0, ubus mock test 3/3; `skills_guard` safe.
 
 ## [1.1.0] — 2026-12-18
 
